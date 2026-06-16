@@ -1,0 +1,45 @@
+.order-cancellation-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 1.4;
+}
+
+.status-pending {
+    background: #fff8e5;
+    color: #b8860b;
+    border: 1px solid #f0d88a;
+}
+
+.status-refunded {
+    background: #ecf7ed;
+    color: #388e3c;
+    border: 1px solid #b7e1bd;
+}
+
+.status-denied {
+    background: #fbe9e7;
+    color: #d32f2f;
+    border: 1px solid #f5c6cb;
+}
+
+.status-request-cancelled {
+    background: #e3f2fd;
+    color: #1976d2;
+    border: 1px solid #bbdefb;
+}
+
+.order-cancellation-page a {
+    color: #0073aa;
+}
+
+.order-cancellation-page a:hover {
+    color: #00a0d2;
+}
+
+.order-cancellation-page button:hover {
+    opacity: 0.9;
+}
